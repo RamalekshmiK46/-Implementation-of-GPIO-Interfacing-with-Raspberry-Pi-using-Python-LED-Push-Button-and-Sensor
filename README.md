@@ -22,11 +22,9 @@ To interface an LED, push button, and digital sensor with the GPIO pins of a Ras
 
 # Circuit Diagram
 
----
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/52897dd4-2a54-4714-ab0b-271caf57676c" />
 
-**To upload Wokwi circuit diagram**
 
----
 
 # GPIO Connections
 
