@@ -167,11 +167,19 @@ except KeyboardInterrupt:
 
 ---
 
-# Observation
+## EXPECTED OUTPUT
 
+```text
+LED OFF
+LED OFF
+LED ON
+LED ON
+LED OFF
+```
 
+When the **push button is pressed** or the **sensor detects the required condition**, the LED glows.
 
----
+When neither input condition is active, the LED remains OFF.
 
 # Result
 
